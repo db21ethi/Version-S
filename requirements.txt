@@ -1,0 +1,8 @@
+streamlit
+fastapi
+uvicorn[standard]
+pandas
+pydantic
+opencv-python
+ultralytics
+requests
